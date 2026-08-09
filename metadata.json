@@ -1,0 +1,6 @@
+{
+  "name": "AI Saathi — Live AI Video Assistant",
+  "description": "Interactive AI video call conversation app featuring Ayesha AI with voice, speech-to-text, natural female voice, and animated avatar.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
